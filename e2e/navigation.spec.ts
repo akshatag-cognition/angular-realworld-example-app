@@ -170,7 +170,7 @@ test.describe('Navigation and Filtering', () => {
       if (i < articles.length - 1) {
         await page.goto('/editor', { waitUntil: 'load' });
         // Wait for editor form to be ready
-        await page.waitForSelector('input[formControlName="title"]', { timeout: 10000 });
+        await page.waitForSelector('input[name="title"]', { timeout: 10000 });
       }
     }
 

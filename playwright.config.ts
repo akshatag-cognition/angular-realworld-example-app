@@ -15,7 +15,7 @@ export default defineConfig({
   timeout: 15000, // 15s per test (default: 30s)
 
   use: {
-    baseURL: 'http://localhost:4200',
+    baseURL: 'http://localhost:4202',
     trace: 'on-first-retry',
     screenshot: 'only-on-failure',
 
@@ -45,8 +45,8 @@ export default defineConfig({
   ],
 
   webServer: {
-    command: 'npm run start',
-    url: 'http://localhost:4200',
+    command: 'npm run dev',
+    url: 'http://localhost:4202',
     reuseExistingServer: !process.env.CI,
     timeout: 120000,
   },
