@@ -29,6 +29,8 @@ export function FollowButton({ profile, onToggle }: FollowButtonProps) {
         updatedProfile = await profilesApi.follow(profile.username);
       }
       onToggle?.(updatedProfile);
+    } catch (error) {
+      console.error('Failed to toggle follow:', error);
     } finally {
       setIsSubmitting(false);
     }

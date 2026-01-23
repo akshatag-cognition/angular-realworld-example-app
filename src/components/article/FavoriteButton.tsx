@@ -30,6 +30,8 @@ export function FavoriteButton({ article, onToggle, children }: FavoriteButtonPr
         await articlesApi.favorite(article.slug);
         onToggle?.(true);
       }
+    } catch (error) {
+      console.error('Failed to toggle favorite:', error);
     } finally {
       setIsSubmitting(false);
     }
